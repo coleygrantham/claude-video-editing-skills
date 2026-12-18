@@ -275,7 +275,7 @@ BEATS = [
  # ---------------- 11. close ----------------
  dict(id='s44_github', kind='full', a='it is in the github repo', b='try it out', tail=0.4, acc=G, grp='H', ins=['24-github-card'],
       brief="""GitHub. Official GitHub mark tile, and a big address bar where the URL types in:
-      github.com/coulditbecoley/claude-video-editing-skills. Three chips: "MIT licence", "Free", "Link in the description". Small
+      github.com/coleygrantham/claude-video-editing-skills. Three chips: "MIT licence", "Free", "Link in the description". Small
       honest line: "Built around my setup: Windows, OBS, an NVIDIA card."
       AUDIT R1: README excerpts must be allowlisted lines, no paths or emails.
       SLOT NOTE: chips here: "Link in the description" only (MIT and Free are said on the face after the scene)."""),
